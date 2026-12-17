@@ -42,6 +42,7 @@ function productionCspPlugin() {
 }
 
 export default defineConfig({
+  base: '/',
   plugins: [react(), productionCspPlugin()],
   build: {
     sourcemap: false,
