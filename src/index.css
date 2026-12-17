@@ -1,0 +1,154 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --aw-espresso: #6b5140;
+    --aw-espresso-deep: #4a3629;
+    --aw-espresso-ink: #3d2b1f;
+    --aw-mocha: #f5eedb;
+    --aw-pale-choc: #f1eae0;
+  }
+
+  body {
+    font-family: 'Satoshi', 'Figtree', 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #ffffff;
+    color: #3d2b1f;
+    overflow-x: clip;
+  }
+
+  .font-brand {
+    font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  }
+}
+
+/* VolgaPro Exact Concave 3D Panoramic Stage */
+.vp-stage-3d {
+  perspective: 720px;
+  perspective-origin: 50% 50%;
+  transform-style: preserve-3d;
+}
+
+.vp-card-3d {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+  will-change: transform, opacity;
+}
+
+@keyframes vp-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.vp-hero-enter {
+  animation: vp-fade-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Euro Pratik style letter-by-letter blur fade-up animation */
+@keyframes ep-letter-reveal {
+  0% {
+    opacity: 0;
+    filter: blur(5px);
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+  }
+}
+
+.ep-letter {
+  display: inline-block;
+  opacity: 0;
+  filter: blur(5px);
+  transform: translateY(20px);
+  animation: ep-letter-reveal 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes ep-banner-zoom {
+  from {
+    transform: scale(1.07);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+.ep-banner-zoom {
+  animation: ep-banner-zoom 1.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes ep-card-fade {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.ep-card-enter {
+  animation: ep-card-fade 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Continuous Left-to-Right Brand Logo Strip */
+@keyframes aw-brands-ltr {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.aw-brands-track-ltr {
+  display: flex;
+  width: max-content;
+  animation: aw-brands-ltr 32s linear infinite;
+  will-change: transform;
+}
+
+.aw-brands-track-ltr:hover {
+  animation-play-state: paused;
+}
+
+/* Flanking gradient line-art using Original Espresso (#6B5140) */
+.vp-line-left {
+  width: 86px;
+  height: 1.5px;
+  background: linear-gradient(90deg, rgba(107, 81, 64, 0) 0%, rgba(107, 81, 64, 0.6) 100%);
+}
+
+.vp-line-right {
+  width: 86px;
+  height: 1.5px;
+  background: linear-gradient(90deg, rgba(107, 81, 64, 0.6) 0%, rgba(107, 81, 64, 0) 100%);
+}
+
+/* Warm Mocha & Espresso Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1eae0;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbbba8;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6b5140;
+}
