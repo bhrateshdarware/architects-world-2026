@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "export:hostinger": "rm -f architects-world-hostinger-deploy.zip && vite build && cd dist && zip -rq ../architects-world-hostinger-deploy.zip ."
   },
   "engines": {
     "node": ">=18"

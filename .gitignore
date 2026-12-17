@@ -35,3 +35,6 @@ Thumbs.db
 # Test coverage & caches
 coverage/
 *.tsbuildinfo
+
+# Hostinger deployment archive
+*.zip
