@@ -206,6 +206,8 @@ export default function ContactPage({ prefilledTopic }) {
           <img
             src={GALLERY_BANNER}
             alt="Contact Architects World Showroom Banner"
+            fetchpriority="high"
+            decoding="sync"
             style={{ filter: 'brightness(66%)' }}
             className="ep-banner-zoom w-full h-full object-cover object-center"
           />

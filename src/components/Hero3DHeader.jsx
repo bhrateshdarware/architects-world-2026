@@ -162,16 +162,17 @@ export default function Hero3DHeader({ onInspectMaterial }) {
                   className="vp-card-3d cursor-pointer group"
                 >
                   <div
-                    className={`relative w-full h-full rounded-[16px] overflow-hidden bg-gradient-to-b from-[#F1EAE0] to-[#F5EEDB] border transition-shadow duration-300 ${
-                      isHovered
-                        ? 'border-[#6B5140]/60 shadow-[0_24px_55px_rgba(107,81,64,0.28)] ring-2 ring-[#6B5140]/40'
-                        : 'border-[#6B5140]/15 shadow-[0_14px_32px_rgba(61,43,31,0.14)]'
-                    }`}
+                    className={`relative w-full h-full rounded-[16px] overflow-hidden bg-gradient-to-b from-[#F1EAE0] to-[#F5EEDB] border transition-shadow duration-300 ${isHovered
+                      ? 'border-[#6B5140]/60 shadow-[0_24px_55px_rgba(107,81,64,0.28)] ring-2 ring-[#6B5140]/40'
+                      : 'border-[#6B5140]/15 shadow-[0_14px_32px_rgba(61,43,31,0.14)]'
+                      }`}
                   >
                     <img
                       src={cat.image}
                       alt={cat.name}
                       draggable={false}
+                      fetchpriority={absRel < 45 ? 'high' : 'low'}
+                      decoding={absRel < 45 ? 'sync' : 'async'}
                       className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
                     />
 

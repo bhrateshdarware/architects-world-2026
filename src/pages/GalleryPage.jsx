@@ -172,6 +172,8 @@ export default function GalleryPage({ onRequestQuote }) {
           <img
             src={GALLERY_BANNER}
             alt="Architects World Surface Applications Gallery Banner"
+            fetchpriority="high"
+            decoding="sync"
             style={{ filter: 'brightness(68%)' }}
             className="ep-banner-zoom w-full h-full object-cover object-center"
           />

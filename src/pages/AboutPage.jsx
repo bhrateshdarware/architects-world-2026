@@ -135,6 +135,8 @@ export default function AboutPage({ onNavigateToSection }) {
           <img
             src={GALLERY_BANNER}
             alt="About Architects World Banner"
+            fetchpriority="high"
+            decoding="sync"
             style={{ filter: 'brightness(66%)' }}
             className="ep-banner-zoom w-full h-full object-cover object-center"
           />

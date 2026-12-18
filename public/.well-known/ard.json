@@ -1,0 +1,57 @@
+{
+  "$schema": "https://ard.dev/schema/v1.json",
+  "version": "1.0",
+  "name": "ARCHITECTS WORLD",
+  "description": "All types of Interior, Exterior & Home Decoration material supplier in Indore supplying architects, designers, builders, and homeowners across India.",
+  "url": "https://architectsworld.in",
+  "llms_txt": "https://architectsworld.in/llms.txt",
+  "contact": {
+    "phone": "+91 9685073331",
+    "whatsapp": "https://wa.me/919685073331",
+    "email": "contact@architectsworld.in",
+    "address": "6A, Sneh Nagar, Sapna Sangeeta Road, Near Agrasen Square, Indore, 452001, Madhya Pradesh, India",
+    "gstin": "23PFHPK6058B1ZD"
+  },
+  "resources": [
+    {
+      "id": "home",
+      "uri": "/",
+      "url": "https://architectsworld.in/",
+      "title": "Home — ARCHITECTS WORLD",
+      "description": "3D material carousel, core architectural material categories, and partner brands showcase.",
+      "mediaType": "text/html"
+    },
+    {
+      "id": "about-us",
+      "uri": "/about-us",
+      "url": "https://architectsworld.in/about-us",
+      "title": "About Us — ARCHITECTS WORLD",
+      "description": "Company story, architectural vision, mission, core values, and supply pillars.",
+      "mediaType": "text/html"
+    },
+    {
+      "id": "gallery",
+      "uri": "/gallery",
+      "url": "https://architectsworld.in/gallery",
+      "title": "Gallery — Space Applications",
+      "description": "Real-world surface installations across living rooms, bedrooms, dining spaces, commercial offices, and exteriors.",
+      "mediaType": "text/html"
+    },
+    {
+      "id": "contact",
+      "uri": "/contact",
+      "url": "https://architectsworld.in/contact",
+      "title": "Contact Us — Showroom & Consultation",
+      "description": "Indore showroom location map, consultation request form, and direct WhatsApp & phone contacts.",
+      "mediaType": "text/html"
+    },
+    {
+      "id": "llms-txt",
+      "uri": "/llms.txt",
+      "url": "https://architectsworld.in/llms.txt",
+      "title": "LLMs Markdown Summary",
+      "description": "Structured Markdown overview of material categories, partner brands, showroom location, and contact details for AI agents.",
+      "mediaType": "text/markdown"
+    }
+  ]
+}

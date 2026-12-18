@@ -1,0 +1,59 @@
+# ARCHITECTS WORLD
+
+> Premium Interior, Exterior & Home Decoration Material Supplier based in Indore, Madhya Pradesh, serving architects, interior designers, builders, and homeowners across India.
+
+## Overview & Business Identity
+
+- **Brand Name**: ARCHITECTS WORLD
+- **Tagline**: Premium Materials for Every Space (All types of Interior, Exterior & Home Decoration material supplier)
+- **Website**: https://architectsworld.in/
+- **Showroom Address**: 6A, Sneh Nagar, Sapna Sangeeta Road, Near Agrasen Square, Indore, 452001, Madhya Pradesh, India
+- **Map Landmark**: 6-A Sneh Nagar, ILVA School Road, Near Indian Petrol Pump, Agrasen Square, Indore 452001
+- **Service Reach**: Supplying elite decorative interior and exterior products with customized solutions for architects, designers, builders, and homeowners across India.
+- **GSTIN**: 23PFHPK6058B1ZD
+
+## Core Material Categories
+
+- **Plywood**: Borer and termite-proof commercial, MR, and BWR grade structural plywood.
+- **WPC (Wood Polymer Composite)**: Weather-proof exterior and interior durability boards and profiles.
+- **MDF / HDHMR Plain & Fluted Panels**: High-density moisture-resistant panels for architectural wall cladding.
+- **Veneers**: Exquisite natural, hybrid, recon, and designer timber veneers for luxury living.
+- **Laminates**: High-pressure decorative laminates in diverse textures, colors, and matte/gloss finishes.
+- **Corian**: Premium solid surface acrylic mineral sheets for seamless counters and vanity tops.
+- **Charcoal Sheets & Louvers**: Modern lightweight interior and exterior charcoal fluted panels and louvers.
+- **Acrylic Laminates (Plain & Fluted)**: Ultra-gloss and anti-fingerprint acrylic laminate sheets.
+- **ASA Sheets (Plain & Fluted)**: Premium architectural ASA sheets for exterior weather protection.
+- **Soffit Panels**: Architectural ceiling soffit panels for exterior overhangs and rooflines.
+- **ACP / HPL**: Aluminium Composite Panels and High-Pressure Laminates for robust facades.
+- **Decorative Wall & Ceiling Panels**: Sculpted and designer decorative panels for luxury interiors.
+
+## Partner & Featured Brands
+
+- **Alstone Industries Pvt Ltd**: Metal composite panels & exterior cladding
+- **Bombay Decore**: Decorative interior wall panels
+- **Element Decore**: Architectural design elements & fluted profiles
+- **Euro Pratik**: High-end decorative laminates, acrylics & louvers
+- **Glo Pvt Ltd & Glorio Pvt Ltd**: Illuminated architectural surfaces & high-gloss panels
+- **Green Industries**: Eco-friendly sustainable wood & panel manufacturing
+- **Handcrafted Panels**: Artisanal hand-carved designer wall panels
+- **Mann Infra Pvt Ltd**: Robust building material supplies
+- **Treelam**: Premium decorative laminates & designer wood surfaces
+- **Century Ply**: Borer-proof structural plywood, veneers & decorative laminates
+- **Merino Laminates**: High-pressure decorative laminates & compact boards
+- **DuPont**: Corian solid surface sheets & seamless architectural applications
+- **Action TESA**: High-density HDHMR, MDF panels, particle boards & flooring
+- **Lamiq**: Architectural louvers, sculpted wall panels & matte surfaces
+
+## Website Pages & Agent Discovery
+
+- **Home**: https://architectsworld.in/ — 3D surface showcase, core material categories, and partner brands
+- **About Us**: https://architectsworld.in/about-us — Company overview, vision, mission, core values, and supply pillars
+- **Gallery**: https://architectsworld.in/gallery — Interior & exterior applications across Living Room, Bedroom, Dining Room, Commercial Spaces, and Outdoors
+- **Contact Us**: https://architectsworld.in/contact — Indore showroom map, direct phone, and WhatsApp consultation desk
+- **ARD Manifest**: https://architectsworld.in/.well-known/ard.json
+
+## Contact Details
+
+- **Phone / WhatsApp**: +91 9685073331
+- **Email**: contact@architectsworld.in
+- **Showroom**: 6A, Sneh Nagar, Sapna Sangeeta Road, Near Agrasen Square, Indore, 452001
