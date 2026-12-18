@@ -117,7 +117,7 @@
 .aw-brands-track-ltr {
   display: flex;
   width: max-content;
-  animation: aw-brands-ltr 32s linear infinite;
+  animation: aw-brands-ltr 48s linear infinite;
   will-change: transform;
 }
 

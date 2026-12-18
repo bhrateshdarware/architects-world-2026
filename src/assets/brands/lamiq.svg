@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 76" fill="none">
+  <!-- Minimalist fluted geometric L mark -->
+  <rect x="10" y="14" width="6" height="44" rx="1.5" fill="#2B1E16"/>
+  <rect x="20" y="14" width="4" height="32" rx="1.5" fill="#6B5140"/>
+  <rect x="10" y="52" width="24" height="6" rx="1.5" fill="#2B1E16"/>
+  <!-- Bold architectural uppercase LAMIQ wordmark -->
+  <text
+    x="46"
+    y="44"
+    fill="#231914"
+    font-family="'Inter', 'Helvetica Neue', Arial, sans-serif"
+    font-size="34"
+    font-weight="800"
+    letter-spacing="7"
+  >LAMIQ</text>
+  <!-- Sub-tagline matching lamiq.in -->
+  <text
+    x="48"
+    y="61"
+    fill="#6B5140"
+    font-family="'Inter', 'Helvetica Neue', Arial, sans-serif"
+    font-size="9.2"
+    font-weight="600"
+    letter-spacing="3.2"
+  >INSPIRE • INNOVATE</text>
+</svg>

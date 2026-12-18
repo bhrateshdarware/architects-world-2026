@@ -21,6 +21,11 @@ import greenIndustriesLogo from '../assets/brands/greenindustries.png';
 import handcraftedLogo from '../assets/brands/handcrafted.png';
 import mannInfraLogo from '../assets/brands/manninfra.png';
 import treelamLogo from '../assets/brands/treelam.svg';
+import centuryPlyLogo from '../assets/brands/centuryply.png';
+import merinoLogo from '../assets/brands/merino.png';
+import dupontLogo from '../assets/brands/dupont.svg';
+import actionTesaLogo from '../assets/brands/actiontesa.png';
+import lamiqLogo from '../assets/brands/lamiq.svg';
 
 export const GALLERY_BANNER = galleryBannerImg;
 
@@ -271,6 +276,46 @@ export const PARTNER_BRANDS = [
     specialty: 'Premium decorative laminates & designer wood surfaces',
     badge: 'Designer Surfaces',
     logo: treelamLogo,
+    logoMode: 'wordmark',
+  },
+  {
+    name: 'Century Ply',
+    shortLabel: 'Century Ply',
+    specialty: 'Borer-proof structural plywood, veneers & decorative laminates',
+    badge: 'Plywood & Surfaces',
+    logo: centuryPlyLogo,
+    logoMode: 'wordmark',
+  },
+  {
+    name: 'Merino Laminates',
+    shortLabel: 'Merino Laminates',
+    specialty: 'High-pressure decorative laminates & compact boards',
+    badge: 'HPL & Surfaces',
+    logo: merinoLogo,
+    logoMode: 'lockup',
+  },
+  {
+    name: 'DuPont',
+    shortLabel: 'DuPont',
+    specialty: 'Corian solid surface sheets & seamless architectural applications',
+    badge: 'Solid Surfaces',
+    logo: dupontLogo,
+    logoMode: 'wordmark',
+  },
+  {
+    name: 'Action TESA',
+    shortLabel: 'Action TESA',
+    specialty: 'High-density HDHMR, MDF panels, particle boards & flooring',
+    badge: 'HDHMR & MDF',
+    logo: actionTesaLogo,
+    logoMode: 'wordmark',
+  },
+  {
+    name: 'Lamiq',
+    shortLabel: 'Lamiq',
+    specialty: 'Architectural louvers, sculpted wall panels & matte surfaces',
+    badge: 'Louvers & Panels',
+    logo: lamiqLogo,
     logoMode: 'wordmark',
   },
 ];
