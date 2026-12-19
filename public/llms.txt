@@ -5,7 +5,7 @@
 ## Overview & Business Identity
 
 - **Brand Name**: ARCHITECTS WORLD
-- **Tagline**: Premium Materials for Every Space (All types of Interior, Exterior & Home Decoration material supplier)
+- **Tagline**: Premium Quality & Innovative Designs (All types of Interior, Exterior & Home Decoration material supplier)
 - **Website**: https://architectsworld.in/
 - **Showroom Address**: 6A, Sneh Nagar, Sapna Sangeeta Road, Near Agrasen Square, Indore, 452001, Madhya Pradesh, India
 - **Map Landmark**: 6-A Sneh Nagar, ILVA School Road, Near Indian Petrol Pump, Agrasen Square, Indore 452001
@@ -57,3 +57,4 @@
 - **Phone / WhatsApp**: +91 9685073331
 - **Email**: contact@architectsworld.in
 - **Showroom**: 6A, Sneh Nagar, Sapna Sangeeta Road, Near Agrasen Square, Indore, 452001
+

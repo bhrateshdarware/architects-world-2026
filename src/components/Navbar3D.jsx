@@ -58,12 +58,12 @@ export default function Navbar3D({
                 {BUSINESS_INFO.brandName}
               </span>
               <span
-                aria-label="Premium Materials for Every Space"
-                className="w-full flex items-center justify-between text-[8.5px] sm:text-[9.5px] font-semibold text-[#6B5140]/85 leading-none mt-1.5"
+                aria-label="Premium Quality & Innovative Designs"
+                className="w-full flex items-center justify-between text-[7.5px] sm:text-[9px] font-semibold text-[#6B5140]/85 leading-none mt-1.5"
               >
-                {'Premium Materials for Every Space'.split('').map((ch, idx) =>
+                {'Premium Quality & Innovative Designs'.split('').map((ch, idx) =>
                   ch === ' ' ? (
-                    <span key={idx} className="w-[3px] sm:w-[4px] shrink-0" aria-hidden="true" />
+                    <span key={idx} className="w-[2.5px] sm:w-[3.5px] shrink-0" aria-hidden="true" />
                   ) : (
                     <span key={idx} aria-hidden="true">
                       {ch}
