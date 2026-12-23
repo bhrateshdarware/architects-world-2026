@@ -1,15 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import {
-  ArrowUpRight,
-  BookOpen,
-  CheckCircle2,
-  FileText,
-  Phone,
-  Search,
-  Sparkles,
-  User,
-  X,
-} from 'lucide-react';
+import { ArrowUpRight, CheckCircle2, Phone, Sparkles, User, X } from 'lucide-react';
 import {
   BUSINESS_INFO,
   CATALOGUE_FILTER_GROUPS,
@@ -30,7 +20,6 @@ const MIN_HUMAN_FILL_MS = 700;
 
 export default function CataloguePage() {
   const [activeFilter, setActiveFilter] = useState('All');
-  const [searchQuery, setSearchQuery] = useState('');
   const [selectedCatalogue, setSelectedCatalogue] = useState(null);
 
   const [customerName, setCustomerName] = useState('');
@@ -38,7 +27,7 @@ export default function CataloguePage() {
   const [trap, setTrap] = useState('');
   const [errors, setErrors] = useState({});
   const [securityNotice, setSecurityNotice] = useState('');
-  const [submittedState, setSubmittedState] = useState(null); // { name, catalogueTitle, category }
+  const [submittedState, setSubmittedState] = useState(null);
 
   const [heroProgress, setHeroProgress] = useState(0);
   const heroRef = useRef(null);
@@ -79,19 +68,9 @@ export default function CataloguePage() {
   }, [selectedCatalogue]);
 
   const filteredCatalogues = useMemo(() => {
-    const cleanQuery = sanitizeText(searchQuery, { maxLength: 60 }).trim().toLowerCase();
-    return CATALOGUE_ITEMS.filter((item) => {
-      const matchesCategory = activeFilter === 'All' || item.category === activeFilter;
-      if (!matchesCategory) return false;
-      if (!cleanQuery) return true;
-      return (
-        item.title.toLowerCase().includes(cleanQuery) ||
-        item.materialType.toLowerCase().includes(cleanQuery) ||
-        item.category.toLowerCase().includes(cleanQuery) ||
-        item.summary.toLowerCase().includes(cleanQuery)
-      );
-    });
-  }, [activeFilter, searchQuery]);
+    if (activeFilter === 'All') return CATALOGUE_ITEMS;
+    return CATALOGUE_ITEMS.filter((item) => item.category === activeFilter);
+  }, [activeFilter]);
 
   const openCatalogueModal = (item) => {
     setSelectedCatalogue(item);
@@ -155,7 +134,6 @@ export default function CataloguePage() {
     const cleanName = sanitizeText(customerName, { maxLength: 60 }).trim();
     const cleanPhone = mobileNumber.replace(/\D/g, '').slice(0, 10);
 
-    // Format message so admin immediately sees which Category & Catalogue the customer requested first
     const messageLines = [
       `*Catalogue Request — ${BUSINESS_INFO.brandName}*`,
       `Category: ${selectedCatalogue.materialType} (${selectedCatalogue.category})`,
@@ -187,7 +165,7 @@ export default function CataloguePage() {
       {/* 1. Sticky Architectural Header Banner */}
       <section
         ref={heroRef}
-        className="sticky top-0 z-0 h-[58vh] sm:h-[66vh] min-h-[400px] max-h-[620px] w-full overflow-hidden bg-[#3B2A1F] flex items-center justify-center"
+        className="sticky top-0 z-0 h-[52vh] sm:h-[58vh] min-h-[360px] max-h-[540px] w-full overflow-hidden bg-[#3B2A1F] flex items-center justify-center"
       >
         <div
           style={{
@@ -198,7 +176,7 @@ export default function CataloguePage() {
         >
           <img
             src={GALLERY_BANNER}
-            alt="Architects World Interior and Exterior Material Catalogues"
+            alt="Architects World Catalogues Banner"
             fetchpriority="high"
             decoding="sync"
             style={{ filter: 'brightness(68%)' }}
@@ -219,7 +197,7 @@ export default function CataloguePage() {
         >
           <h1
             aria-label={BANNER_TITLE}
-            className="text-2xl sm:text-5xl lg:text-[60px] font-light tracking-[0.14em] text-white uppercase leading-tight"
+            className="text-3xl sm:text-5xl lg:text-[60px] font-light tracking-[0.16em] text-white uppercase leading-tight"
           >
             {BANNER_TITLE.split('').map((ch, idx) => (
               <span
@@ -231,170 +209,125 @@ export default function CataloguePage() {
               </span>
             ))}
           </h1>
-          <p className="mt-4 text-xs sm:text-sm uppercase tracking-[0.26em] text-white/75">
-            Architectural Material Editions • Request Direct PDF Lookbooks
-          </p>
         </div>
       </section>
 
-      {/* 2. Overlapping Solid White Catalogue Sheet */}
+      {/* 2. Clean Euro Pratik-Inspired Pure White Catalogue Gallery */}
       <section className="relative z-10 bg-white rounded-t-[28px] sm:rounded-t-[36px] shadow-[0_-24px_60px_rgba(61,43,31,0.28)] py-14 sm:py-20">
-        <div className="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-10">
-          {/* Editorial Heading */}
-          <div className="max-w-[820px] mx-auto text-center space-y-4">
-            <h2 className="text-3xl sm:text-4xl lg:text-[46px] font-medium tracking-[-0.02em] leading-[1.15] text-[#3D2B1F]">
-              Material <span className="text-[#6B5140] font-semibold">Catalogue Library</span>
-            </h2>
-            <p className="text-sm sm:text-base text-[#6B5140]/85 leading-relaxed">
-              Explore our curated collection of interior and exterior surface lookbooks. Click any
-              catalogue below, enter your name and WhatsApp number, and receive the digital
-              edition directly from our showroom desk.
-            </p>
-          </div>
-
-          {/* Category Filter Chips + Search Bar */}
-          <div className="mt-10 sm:mt-12 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 pb-6 border-b border-[#6B5140]/12">
-            <div className="flex flex-wrap items-center gap-2">
-              {CATALOGUE_FILTER_GROUPS.map((group) => {
-                const active = activeFilter === group;
-                return (
-                  <button
-                    key={group}
-                    type="button"
-                    onClick={() => setActiveFilter(group)}
-                    className={`px-3.5 py-2 rounded-full text-xs sm:text-[13px] font-medium transition-all ${
-                      active
-                        ? 'bg-[#6B5140] text-white shadow-[0_6px_16px_rgba(107,81,64,0.25)]'
-                        : 'bg-[#F5EEDB]/75 text-[#4A3629] hover:bg-[#F5EEDB] border border-[#6B5140]/14'
-                    }`}
-                  >
-                    {group}
-                  </button>
-                );
-              })}
-            </div>
-
-            <div className="relative w-full lg:w-72 shrink-0">
-              <Search className="w-4 h-4 text-[#6B5140]/60 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
-              <input
-                type="text"
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Search veneers, louvers, corian..."
-                aria-label="Search material catalogues"
-                maxLength={60}
-                className="w-full pl-10 pr-4 py-2.5 rounded-full bg-[#FDFBF8] border border-[#6B5140]/18 text-xs sm:text-sm text-[#3D2B1F] placeholder:text-[#6B5140]/45 focus:outline-none focus:border-[#6B5140] focus:ring-2 focus:ring-[#6B5140]/12 transition-all"
-              />
-            </div>
-          </div>
-
-          {/* Count Summary */}
-          <div className="mt-5 flex items-center justify-between text-xs uppercase tracking-[0.14em] text-[#6B5140]/70">
-            <span>
-              Showing {filteredCatalogues.length} of {CATALOGUE_ITEMS.length} Catalogues
-            </span>
-            <span className="hidden sm:inline">Click any brochure to request on WhatsApp</span>
-          </div>
-
-          {/* 20-Item Editorial Catalogue Grid */}
-          {filteredCatalogues.length === 0 ? (
-            <div className="mt-10 rounded-[24px] border border-[#6B5140]/14 bg-[#F5EEDB]/35 p-10 text-center space-y-3">
-              <p className="text-base font-medium text-[#3D2B1F]">
-                No catalogues match "{searchQuery}".
-              </p>
-              <button
-                type="button"
-                onClick={() => {
-                  setActiveFilter('All');
-                  setSearchQuery('');
-                }}
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#6B5140] text-white text-xs font-medium hover:bg-[#533D30] transition-colors"
-              >
-                Show All {CATALOGUE_ITEMS.length} Catalogues
-              </button>
-            </div>
-          ) : (
-            <div className="mt-7 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 sm:gap-6">
-              {filteredCatalogues.map((item) => (
+        <div className="max-w-[1220px] mx-auto px-5 sm:px-8 lg:px-12">
+          {/* Clean Centered Category Filter Row */}
+          <div className="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
+            {CATALOGUE_FILTER_GROUPS.map((group) => {
+              const active = activeFilter === group;
+              return (
                 <button
-                  key={item.id}
+                  key={group}
                   type="button"
-                  onClick={() => openCatalogueModal(item)}
-                  className="group text-left rounded-[22px] border border-[#6B5140]/15 bg-gradient-to-br from-[#FFFFFF] via-[#FBF8F3] to-[#F5EEDB]/75 overflow-hidden shadow-[0_8px_24px_rgba(61,43,31,0.06)] hover:shadow-[0_20px_44px_rgba(61,43,31,0.14)] hover:border-[#6B5140]/40 hover:-translate-y-1 transition-all duration-300 flex flex-col"
+                  onClick={() => setActiveFilter(group)}
+                  className={`px-4 py-2 rounded-[6px] text-xs sm:text-[13px] font-normal tracking-[0.01em] transition-all duration-200 ${
+                    active
+                      ? 'bg-[#6B5140] text-white border border-[#6B5140] shadow-[0_6px_16px_rgba(107,81,64,0.22)]'
+                      : 'bg-white text-[#3D2B1F] border border-[#6B5140]/25 hover:border-[#6B5140]'
+                  }`}
                 >
-                  {/* Brochure Cover Preview */}
-                  <div className="relative aspect-[16/11] w-full overflow-hidden bg-[#3B2A1F]">
-                    <img
-                      src={item.image}
-                      alt={`${item.title} — ${item.materialType}`}
-                      loading="lazy"
-                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  {group}
+                </button>
+              );
+            })}
+          </div>
+
+          {/* Clean 4-Column 3D Catalogue Book Grid — Image + Name Only */}
+          <div className="mt-14 sm:mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-10 gap-y-14 sm:gap-y-16">
+            {filteredCatalogues.map((item) => (
+              <button
+                key={item.id}
+                type="button"
+                onClick={() => openCatalogueModal(item)}
+                className="group flex flex-col items-center text-center focus:outline-none"
+              >
+                {/* 3D Standing Hardcover Brochure Mockup */}
+                <div
+                  className="relative w-[200px] sm:w-[215px] aspect-[3/4.05] transition-transform duration-500 ease-out group-hover:-translate-y-2"
+                  style={{ perspective: '1100px' }}
+                >
+                  {/* Soft Floor Drop Shadow */}
+                  <div
+                    aria-hidden="true"
+                    className="absolute -bottom-3.5 left-5 right-3 h-6 rounded-[50%] bg-[#2B1D14]/25 blur-lg transition-all duration-500 group-hover:bg-[#2B1D14]/35 group-hover:blur-xl group-hover:scale-105"
+                  />
+
+                  {/* Tilted 3D Book Body */}
+                  <div
+                    className="relative w-full h-full transition-transform duration-500 ease-out [transform:rotateY(-18deg)_rotateX(2deg)] group-hover:[transform:rotateY(-8deg)_rotateX(1deg)]"
+                    style={{ transformStyle: 'preserve-3d' }}
+                  >
+                    {/* Right-Side Thick Cream/White Page Stack */}
+                    <div
+                      aria-hidden="true"
+                      className="absolute top-[5px] bottom-[5px] -right-[14px] w-[16px] rounded-r-[3px] border-y border-r border-[#D6CEC4]"
+                      style={{
+                        background:
+                          'repeating-linear-gradient(90deg, #FBF9F6 0px, #FBF9F6 2px, #E6DFD6 2px, #E6DFD6 3.5px)',
+                        transform: 'rotateY(78deg)',
+                        transformOrigin: 'left center',
+                        boxShadow: 'inset -3px 0 6px rgba(61,43,31,0.14)',
+                      }}
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent" />
 
-                    {/* Top Badge */}
-                    <div className="absolute top-3 left-3 right-3 flex items-center justify-between gap-2">
-                      <span className="px-2.5 py-1 rounded-full bg-white/92 backdrop-blur-sm text-[10px] font-semibold uppercase tracking-[0.12em] text-[#4A3629]">
-                        {item.materialType}
-                      </span>
-                      <span className="px-2 py-1 rounded-full bg-black/45 backdrop-blur-sm text-[10px] font-medium tracking-[0.08em] text-white/90">
-                        {item.code}
-                      </span>
-                    </div>
+                    {/* Dark Hardcover Back Lip Behind Pages */}
+                    <div
+                      aria-hidden="true"
+                      className="absolute top-[2px] bottom-[2px] -right-[17px] w-[6px] rounded-r-[4px] bg-[#1F1713]"
+                      style={{
+                        transform: 'rotateY(78deg)',
+                        transformOrigin: 'left center',
+                      }}
+                    />
 
-                    {/* Bottom Edition Line */}
-                    <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between gap-2 text-white">
-                      <span className="inline-flex items-center gap-1.5 text-[11px] font-medium text-white/90">
-                        <BookOpen className="w-3.5 h-3.5 text-[#F5EEDB]" />
-                        {item.edition}
-                      </span>
-                      <span className="w-7 h-7 rounded-full bg-white/20 backdrop-blur-md border border-white/30 flex items-center justify-center group-hover:bg-white group-hover:text-[#3D2B1F] transition-colors">
-                        <ArrowUpRight className="w-3.5 h-3.5" />
-                      </span>
-                    </div>
-                  </div>
+                    {/* Front Printed Catalogue Cover */}
+                    <div className="relative w-full h-full rounded-[6px] overflow-hidden bg-[#2D211B] shadow-[8px_14px_26px_rgba(35,24,18,0.28)] border border-white/15">
+                      <img
+                        src={item.image}
+                        alt={item.title}
+                        loading="lazy"
+                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                      />
 
-                  {/* Brochure Copy & Action Footer */}
-                  <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between gap-4">
-                    <div>
-                      <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-[#6B5140]/75">
-                        {item.category}
-                      </p>
-                      <h3 className="mt-1 text-[17px] font-semibold tracking-[-0.01em] leading-snug text-[#3D2B1F] group-hover:text-[#6B5140] transition-colors">
-                        {item.title}
-                      </h3>
-                      <p className="mt-2 text-xs text-[#6B5140]/85 leading-relaxed line-clamp-2">
-                        {item.summary}
-                      </p>
+                      {/* Subtle Editorial Cover Overlay */}
+                      <div className="absolute inset-0 bg-gradient-to-t from-[#1E140F]/90 via-[#1E140F]/18 to-[#1E140F]/45" />
 
-                      {/* Highlights */}
-                      <div className="mt-3 flex flex-wrap gap-1.5">
-                        {item.highlights.map((tag) => (
-                          <span
-                            key={tag}
-                            className="px-2 py-0.5 rounded-md bg-[#F1EAE0]/85 border border-[#6B5140]/12 text-[10px] font-medium text-[#4A3629]"
-                          >
-                            {tag}
-                          </span>
-                        ))}
+                      {/* Spine crease highlight on left */}
+                      <div
+                        aria-hidden="true"
+                        className="absolute inset-y-0 left-0 w-3 bg-gradient-to-r from-black/45 via-white/15 to-transparent"
+                      />
+
+                      {/* Minimal Cover Branding & Title Printed on Cover */}
+                      <div className="absolute top-3.5 left-4 right-3.5 flex items-center justify-between text-white/85">
+                        <span className="text-[8.5px] font-semibold uppercase tracking-[0.2em]">
+                          Architects World
+                        </span>
+                        <span className="text-[8px] tracking-[0.14em] text-[#F5EEDB]/85 uppercase">
+                          {item.edition}
+                        </span>
+                      </div>
+
+                      <div className="absolute bottom-4 left-4 right-4 text-left text-white">
+                        <p className="text-[15px] font-medium leading-tight tracking-[0.01em] drop-shadow">
+                          {item.title}
+                        </p>
                       </div>
                     </div>
-
-                    <div className="pt-3 border-t border-[#6B5140]/12 flex items-center justify-between gap-2">
-                      <span className="inline-flex items-center gap-1.5 text-[11px] text-[#6B5140]/75">
-                        <FileText className="w-3.5 h-3.5 text-[#6B5140]" />
-                        {item.pages}
-                      </span>
-                      <span className="text-xs font-semibold text-[#3D2B1F] group-hover:text-[#6B5140] inline-flex items-center gap-1">
-                        Get Catalogue
-                        <ArrowUpRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                      </span>
-                    </div>
                   </div>
-                </button>
-              ))}
-            </div>
-          )}
+                </div>
+
+                {/* Clean Centered Catalogue Name Only */}
+                <h2 className="mt-7 text-[18px] sm:text-[19px] font-normal tracking-[-0.01em] text-[#3D2B1F] group-hover:text-[#6B5140] transition-colors">
+                  {item.title}
+                </h2>
+              </button>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -411,7 +344,6 @@ export default function CataloguePage() {
             onClick={(e) => e.stopPropagation()}
             className="relative w-full max-w-md rounded-[26px] border border-[#6B5140]/20 bg-gradient-to-b from-[#FFFFFF] to-[#F7F1E8] shadow-[0_28px_70px_rgba(0,0,0,0.4)] overflow-hidden"
           >
-            {/* Close Button */}
             <button
               type="button"
               onClick={closeModal}
@@ -437,9 +369,8 @@ export default function CataloguePage() {
                 </h3>
                 <p className="mt-2.5 text-sm text-[#6B5140]/85 leading-relaxed">
                   Your request for{' '}
-                  <strong className="text-[#3D2B1F]">{submittedState.catalogueTitle}</strong> (
-                  {submittedState.category}) has been shared with our Architects World desk on
-                  WhatsApp.
+                  <strong className="text-[#3D2B1F]">{submittedState.catalogueTitle}</strong> has
+                  been sent to our team on WhatsApp.
                 </p>
                 <button
                   type="button"
@@ -451,7 +382,7 @@ export default function CataloguePage() {
               </div>
             ) : (
               <>
-                {/* Selected Catalogue Preview Header */}
+                {/* Selected Catalogue Header */}
                 <div className="relative h-36 w-full overflow-hidden bg-[#3B2A1F]">
                   <img
                     src={selectedCatalogue.image}
@@ -462,7 +393,7 @@ export default function CataloguePage() {
                   <div className="absolute bottom-3.5 left-5 right-12 text-white">
                     <span className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#F5EEDB]">
                       <Sparkles className="w-3 h-3" />
-                      {selectedCatalogue.materialType} • {selectedCatalogue.code}
+                      {selectedCatalogue.materialType}
                     </span>
                     <h3
                       id="catalogue-modal-title"
@@ -475,12 +406,9 @@ export default function CataloguePage() {
 
                 {/* Name + Mobile Form */}
                 <form onSubmit={handleSendToWhatsApp} noValidate className="p-6 sm:p-7 space-y-4">
-                  <div>
-                    <p className="text-xs text-[#6B5140]/85 leading-relaxed">
-                      Enter your name and WhatsApp mobile number below to receive this catalogue
-                      directly from our team.
-                    </p>
-                  </div>
+                  <p className="text-xs text-[#6B5140]/85 leading-relaxed">
+                    Enter your name and WhatsApp mobile number below to receive this catalogue.
+                  </p>
 
                   {/* Honeypot field */}
                   <div className="sr-only" aria-hidden="true">
@@ -581,4 +509,3 @@ export default function CataloguePage() {
     </div>
   );
 }
-
