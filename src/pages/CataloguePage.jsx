@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowUpRight, CheckCircle2, Phone, Sparkles, User, X } from 'lucide-react';
+import { ArrowUpRight, CheckCircle2, Phone, User, X } from 'lucide-react';
 import {
   BUSINESS_INFO,
   CATALOGUE_FILTER_GROUPS,
@@ -209,6 +209,9 @@ export default function CataloguePage() {
               </span>
             ))}
           </h1>
+          <p className="mt-4 text-xs sm:text-sm uppercase tracking-[0.26em] text-white/75">
+            Curated Interior &amp; Exterior Lookbooks
+          </p>
         </div>
       </section>
 
@@ -391,13 +394,9 @@ export default function CataloguePage() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#231914]/95 via-[#231914]/45 to-black/20" />
                   <div className="absolute bottom-3.5 left-5 right-12 text-white">
-                    <span className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#F5EEDB]">
-                      <Sparkles className="w-3 h-3" />
-                      {selectedCatalogue.materialType}
-                    </span>
                     <h3
                       id="catalogue-modal-title"
-                      className="mt-1 text-lg font-semibold leading-snug text-white"
+                      className="text-lg font-semibold leading-snug text-white"
                     >
                       {selectedCatalogue.title}
                     </h3>
