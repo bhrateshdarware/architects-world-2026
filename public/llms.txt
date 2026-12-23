@@ -38,6 +38,7 @@
 
 - **Home**: https://architectsworld.in/ — 3D surface showcase, core material categories, and partner brands
 - **About Us**: https://architectsworld.in/about-us — Company overview, vision, mission, core values, and supply pillars
+- **Catalogue**: https://architectsworld.in/catalogue — 20 curated interior & exterior material catalogues with instant WhatsApp brochure request
 - **Gallery**: https://architectsworld.in/gallery — Interior & exterior applications across Living Room, Bedroom, Dining Room, Commercial Spaces, and Outdoors
 - **Contact Us**: https://architectsworld.in/contact — Indore showroom map, direct phone, and WhatsApp consultation desk
 - **ARD Manifest**: https://architectsworld.in/.well-known/ard.json

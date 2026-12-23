@@ -38,6 +38,14 @@
       "mediaType": "text/html"
     },
     {
+      "id": "catalogue",
+      "uri": "/catalogue",
+      "url": "https://architectsworld.in/catalogue",
+      "title": "Material Catalogue Library",
+      "description": "Curated digital brochures across 20 interior & exterior surface lines with instant WhatsApp PDF request.",
+      "mediaType": "text/html"
+    },
+    {
       "id": "contact",
       "uri": "/contact",
       "url": "https://architectsworld.in/contact",
@@ -55,3 +63,4 @@
     }
   ]
 }
+

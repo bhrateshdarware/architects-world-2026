@@ -5,6 +5,7 @@ import MaterialsShowcase from './components/MaterialsShowcase';
 import BrandsMarquee from './components/BrandsMarquee';
 import Footer from './components/Footer';
 import AboutPage from './pages/AboutPage';
+import CataloguePage from './pages/CataloguePage';
 import ContactPage from './pages/ContactPage';
 import GalleryPage from './pages/GalleryPage';
 import { MATERIAL_CATEGORIES } from './data/catalog';
@@ -12,6 +13,7 @@ import { isSafeSectionId, sanitizeText } from './utils/security';
 
 function normalizePath(pathname) {
   if (pathname === '/about-us' || pathname === '/about') return '/about-us';
+  if (pathname === '/catalogue' || pathname === '/catelogue') return '/catalogue';
   if (pathname === '/gallery' || pathname === '/product-applications') return '/gallery';
   if (pathname === '/contact') return '/contact';
   return '/';
@@ -74,6 +76,8 @@ export default function App() {
         {currentPath === '/about-us' && (
           <AboutPage onNavigate={navigate} onNavigateToSection={navigateToSection} />
         )}
+
+        {currentPath === '/catalogue' && <CataloguePage />}
 
         {currentPath === '/gallery' && <GalleryPage onRequestQuote={handleRequestQuote} />}
 

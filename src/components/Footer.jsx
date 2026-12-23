@@ -114,6 +114,18 @@ export default function Footer({ onNavigate, onNavigateToSection }) {
               </li>
               <li>
                 <a
+                  href="/catalogue"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigate('/catalogue');
+                  }}
+                  className="hover:text-white transition-colors"
+                >
+                  Catalogue
+                </a>
+              </li>
+              <li>
+                <a
                   href="/gallery"
                   onClick={(e) => {
                     e.preventDefault();

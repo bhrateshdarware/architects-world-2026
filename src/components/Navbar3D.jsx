@@ -149,6 +149,21 @@ export default function Navbar3D({
             </div>
 
             <a
+              href="/catalogue"
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate('/catalogue');
+              }}
+              className={`text-[15px] font-medium transition-colors ${
+                currentPath === '/catalogue'
+                  ? 'text-[#4A3629] font-semibold'
+                  : 'text-[#6B5140]/75 hover:text-[#3D2B1F]'
+              }`}
+            >
+              Catalogue
+            </a>
+
+            <a
               href="/gallery"
               onClick={(e) => {
                 e.preventDefault();
@@ -232,6 +247,21 @@ export default function Navbar3D({
                 className="px-3 py-2 rounded-[10px] text-sm font-medium text-[#6B5140]/80 hover:bg-[#6B5140]/10"
               >
                 Products (Core Material Lines)
+              </a>
+              <a
+                href="/catalogue"
+                onClick={(e) => {
+                  e.preventDefault();
+                  setMobileOpen(false);
+                  onNavigate('/catalogue');
+                }}
+                className={`px-3 py-2 rounded-[10px] text-sm font-medium hover:bg-[#6B5140]/10 ${
+                  currentPath === '/catalogue'
+                    ? 'text-[#4A3629] font-semibold'
+                    : 'text-[#6B5140]/80'
+                }`}
+              >
+                Catalogue
               </a>
               <a
                 href="/gallery"
