@@ -26,6 +26,29 @@ import merinoLogo from '../assets/brands/merino.png';
 import dupontLogo from '../assets/brands/dupont.svg';
 import actionTesaLogo from '../assets/brands/actiontesa.png';
 import lamiqLogo from '../assets/brands/lamiq.svg';
+import e3GroupLogo from '../assets/brands/e3group.png';
+import mysticPanelsLogo from '../assets/brands/mysticpanels.svg';
+import voxLogo from '../assets/brands/vox.svg';
+import pareLogo from '../assets/brands/pare.png';
+import lebenLogo from '../assets/brands/leben.png';
+import cisconLogo from '../assets/brands/ciscon.png';
+import theTreeCompanyLogo from '../assets/brands/thetreecompany.png';
+import asiaticLogo from '../assets/brands/asiatic.png';
+import galaLogo from '../assets/brands/gala.png';
+import centuryLaminatesLogo from '../assets/brands/centurylaminates.svg';
+import archidplyLogo from '../assets/brands/archidply.png';
+import blackCobraLogo from '../assets/brands/blackcobra.png';
+import advanceLogo from '../assets/brands/advance.png';
+import royalTouchLogo from '../assets/brands/royaltouche.png';
+import stylamLogo from '../assets/brands/stylam.png';
+import welmicaLogo from '../assets/brands/welmica.png';
+import vivaAcpLogo from '../assets/brands/viva.png';
+import aludecorLogo from '../assets/brands/aludecor.svg';
+import alstrongLogo from '../assets/brands/alstrong.png';
+import himacsLogo from '../assets/brands/himacs.png';
+import hanexLogo from '../assets/brands/hanex.svg';
+import durlaxLogo from '../assets/brands/durlax.png';
+import duraseinLogo from '../assets/brands/durasein.webp';
 
 export const GALLERY_BANNER = galleryBannerImg;
 
@@ -207,120 +230,295 @@ export const MATERIAL_CATEGORIES = [
   },
 ];
 
-export const PARTNER_BRANDS = [
+export const BRAND_GROUPS = [
   {
-    name: 'Alstone Industries Pvt Ltd',
-    shortLabel: 'Alstone',
-    specialty: 'Metal composite panels & cladding',
-    badge: 'Facade & Cladding',
-    logo: alstoneLogo,
-    logoMode: 'wordmark',
+    id: 'panels-ceilings',
+    title: 'Interior Panels, Ceilings & Decorative Surfaces',
+    brands: [
+      {
+        name: 'E3 Group',
+        shortLabel: 'E3 Group',
+        specialty: 'Interior wall panels, ACP, louvers & decorative surfaces',
+        logo: e3GroupLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'VOX',
+        shortLabel: 'VOX',
+        specialty: 'Architectural ceiling soffits, wall panels & modular systems',
+        logo: voxLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'PARÉ',
+        shortLabel: 'PARÉ',
+        specialty: 'Next-generation architectural wall panels & ceiling systems',
+        logo: pareLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'LEBEN',
+        shortLabel: 'LEBEN',
+        specialty: 'Calcium polymer composite panels, louvers & architectural ceilings',
+        logo: lebenLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'Mystic Panels and Planks',
+        shortLabel: 'Mystic Panels & Planks',
+        specialty: 'Designer charcoal panels, fluted planks & liquid metal sheets',
+        logo: mysticPanelsLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'Euro Pratik',
+        shortLabel: 'Euro Pratik',
+        specialty: 'High-end decorative laminates, acrylics & louvers',
+        logo: euroPratikLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'Ciscon Decor',
+        shortLabel: 'Ciscon Decor',
+        specialty: 'UV marble sheets, acrylic laminates & interior louvers',
+        logo: cisconLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'The Tree Company',
+        shortLabel: 'The Tree Company',
+        specialty: 'Architectural surface panels, acrylics & bespoke interior cladding',
+        logo: theTreeCompanyLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'Lamiq',
+        shortLabel: 'Lamiq',
+        specialty: 'Architectural louvers, sculpted wall panels & matte surfaces',
+        logo: lamiqLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'Element Decore',
+        shortLabel: 'Element Decore',
+        specialty: 'Architectural design elements & fluted profiles',
+        logo: elementDecoreLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'Bombay Decore',
+        shortLabel: 'Bombay Decore',
+        specialty: 'Decorative interior wall panels',
+        logo: bombayDecoreLogo,
+        logoMode: 'lockup',
+      },
+      {
+        name: 'Glo Pvt Ltd & Glorio Pvt Ltd',
+        shortLabel: 'Glo & Glorio',
+        specialty: 'Illuminated architectural surfaces & high-gloss panels',
+        logo: gloirioLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'Asiatic Surface',
+        shortLabel: 'Asiatic Surface',
+        specialty: 'Decorative interior panels & surface finishes',
+        logo: asiaticLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'Gala Decor',
+        shortLabel: 'Gala Decor',
+        specialty: 'Decorative interior wall panels & decorative surfaces',
+        logo: galaLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'Handcrafted Panels',
+        shortLabel: 'Handcrafted Panels',
+        specialty: 'Artisanal hand-carved designer wall panels',
+        logo: handcraftedLogo,
+        logoMode: 'lockup',
+      },
+    ],
   },
   {
-    name: 'Bombay Decore',
-    shortLabel: 'Bombay Decore',
-    specialty: 'Decorative interior wall panels',
-    badge: 'Wall Surfaces',
-    logo: bombayDecoreLogo,
-    logoMode: 'lockup',
+    id: 'plywood-veneer-laminates',
+    title: 'Plywood, Veneers & Decorative Laminates',
+    brands: [
+      {
+        name: 'CenturyPly',
+        shortLabel: 'CenturyPly',
+        specialty: 'Borer-proof structural plywood, veneers & architectural wood',
+        logo: centuryPlyLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'CenturyLaminates',
+        shortLabel: 'CenturyLaminates',
+        specialty: 'Designer high-pressure laminates & specialty interior finishes',
+        logo: centuryLaminatesLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'Merino Laminates',
+        shortLabel: 'Merino Laminates',
+        specialty: 'High-pressure decorative laminates & compact boards',
+        logo: merinoLogo,
+        logoMode: 'lockup',
+      },
+      {
+        name: 'Archidply',
+        shortLabel: 'Archidply',
+        specialty: 'Structural plywood, natural veneers & decorative laminates',
+        logo: archidplyLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'Action TESA',
+        shortLabel: 'Action TESA',
+        specialty: 'High-density HDHMR, MDF panels, particle boards & flooring',
+        logo: actionTesaLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'Advance Decorative Laminates',
+        shortLabel: 'Advance Laminates',
+        specialty: 'Decorative laminates, PVC laminates & interior cladding',
+        logo: advanceLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'Royal Touch',
+        shortLabel: 'Royal Touch',
+        specialty: 'Luxury decorative laminates & architectural surface textures',
+        logo: royalTouchLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'STYLAM',
+        shortLabel: 'STYLAM',
+        specialty: 'High-pressure decorative laminates, acrylics & exterior HPL',
+        logo: stylamLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'Treelam',
+        shortLabel: 'Treelam',
+        specialty: 'Premium decorative laminates & designer wood surfaces',
+        logo: treelamLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'Black Cobra',
+        shortLabel: 'Black Cobra',
+        specialty: 'Structural plywood, mica laminates & WPC boards',
+        logo: blackCobraLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'Welmica',
+        shortLabel: 'Welmica',
+        specialty: 'Decorative laminates & interior surfacing sheets',
+        logo: welmicaLogo,
+        logoMode: 'lockup',
+      },
+      {
+        name: 'Green Industries',
+        shortLabel: 'Green Industries',
+        specialty: 'Eco-friendly sustainable wood & panel manufacturing',
+        logo: greenIndustriesLogo,
+        logoMode: 'lockup',
+      },
+      {
+        name: 'Mann Infra Pvt Ltd',
+        shortLabel: 'Mann Infra',
+        specialty: 'Robust building material supplies',
+        logo: mannInfraLogo,
+        logoMode: 'lockup',
+      },
+    ],
   },
   {
-    name: 'Element Decore',
-    shortLabel: 'Element Decore',
-    specialty: 'Architectural design elements & fluted profiles',
-    badge: 'Fluted Profiles',
-    logo: elementDecoreLogo,
-    logoMode: 'wordmark',
+    id: 'acp-cladding',
+    title: 'ACP – Aluminium Composite Panels',
+    brands: [
+      {
+        name: 'Alstone Industries Pvt Ltd',
+        shortLabel: 'Alstone',
+        specialty: 'Metal composite panels & facade cladding',
+        logo: alstoneLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'VIVA ACP',
+        shortLabel: 'VIVA ACP',
+        specialty: 'Aluminium composite panels & exterior architectural cladding',
+        logo: vivaAcpLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'Aludecor',
+        shortLabel: 'Aludecor',
+        specialty: 'Fire-retardant ACP sheets & metallic facade systems',
+        logo: aludecorLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'Alstrong',
+        shortLabel: 'Alstrong',
+        specialty: 'Aluminium composite panels & precision cladding',
+        logo: alstrongLogo,
+        logoMode: 'wordmark',
+      },
+    ],
   },
   {
-    name: 'Euro Pratik',
-    shortLabel: 'Euro Pratik',
-    specialty: 'High-end decorative laminates, acrylics & louvers',
-    badge: 'Laminates & Louvers',
-    logo: euroPratikLogo,
-    logoMode: 'wordmark',
-  },
-  {
-    name: 'Glo Pvt Ltd & Glorio Pvt Ltd',
-    shortLabel: 'Glo & Glorio',
-    specialty: 'Illuminated architectural surfaces & high-gloss panels',
-    badge: 'Illuminated & Gloss',
-    logo: gloirioLogo,
-    logoMode: 'wordmark',
-  },
-  {
-    name: 'Green Industries',
-    shortLabel: 'Green Industries',
-    specialty: 'Eco-friendly sustainable wood & panel manufacturing',
-    badge: 'Sustainable Timber',
-    logo: greenIndustriesLogo,
-    logoMode: 'lockup',
-  },
-  {
-    name: 'Handcrafted Panels',
-    shortLabel: 'Handcrafted Panels',
-    specialty: 'Artisanal hand-carved designer wall panels',
-    badge: 'Artisanal Craft',
-    logo: handcraftedLogo,
-    logoMode: 'lockup',
-  },
-  {
-    name: 'Mann Infra Pvt Ltd',
-    shortLabel: 'Mann Infra',
-    specialty: 'Robust building material supplies',
-    badge: 'Structural Supply',
-    logo: mannInfraLogo,
-    logoMode: 'lockup',
-  },
-  {
-    name: 'Treelam',
-    shortLabel: 'Treelam',
-    specialty: 'Premium decorative laminates & designer wood surfaces',
-    badge: 'Designer Surfaces',
-    logo: treelamLogo,
-    logoMode: 'wordmark',
-  },
-  {
-    name: 'Century Ply',
-    shortLabel: 'Century Ply',
-    specialty: 'Borer-proof structural plywood, veneers & decorative laminates',
-    badge: 'Plywood & Surfaces',
-    logo: centuryPlyLogo,
-    logoMode: 'wordmark',
-  },
-  {
-    name: 'Merino Laminates',
-    shortLabel: 'Merino Laminates',
-    specialty: 'High-pressure decorative laminates & compact boards',
-    badge: 'HPL & Surfaces',
-    logo: merinoLogo,
-    logoMode: 'lockup',
-  },
-  {
-    name: 'DuPont',
-    shortLabel: 'DuPont',
-    specialty: 'Corian solid surface sheets & seamless architectural applications',
-    badge: 'Solid Surfaces',
-    logo: dupontLogo,
-    logoMode: 'wordmark',
-  },
-  {
-    name: 'Action TESA',
-    shortLabel: 'Action TESA',
-    specialty: 'High-density HDHMR, MDF panels, particle boards & flooring',
-    badge: 'HDHMR & MDF',
-    logo: actionTesaLogo,
-    logoMode: 'wordmark',
-  },
-  {
-    name: 'Lamiq',
-    shortLabel: 'Lamiq',
-    specialty: 'Architectural louvers, sculpted wall panels & matte surfaces',
-    badge: 'Louvers & Panels',
-    logo: lamiqLogo,
-    logoMode: 'wordmark',
+    id: 'solid-surface',
+    title: 'Acrylic & Solid Surface',
+    brands: [
+      {
+        name: 'DuPont Corian',
+        shortLabel: 'DuPont Corian',
+        specialty: 'Corian solid surface sheets & seamless architectural applications',
+        logo: dupontLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'LG HI-MACS',
+        shortLabel: 'LG HI-MACS',
+        specialty: 'Natural acrylic solid stone surfaces for seamless counters & facades',
+        logo: himacsLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'HANEX',
+        shortLabel: 'HANEX',
+        specialty: '100% acrylic solid surfaces by Hyundai L&C',
+        logo: hanexLogo,
+        logoMode: 'wordmark',
+      },
+      {
+        name: 'Durlax Top Surface',
+        shortLabel: 'Durlax Top Surface',
+        specialty: 'Acrylic solid surfaces & luxury seamless vanity tops',
+        logo: durlaxLogo,
+        logoMode: 'lockup',
+      },
+      {
+        name: 'DURASEIN',
+        shortLabel: 'DURASEIN',
+        specialty: 'High-performance architectural acrylic solid surfaces',
+        logo: duraseinLogo,
+        logoMode: 'wordmark',
+      },
+    ],
   },
 ];
+
+export const PARTNER_BRANDS = BRAND_GROUPS.flatMap((group) =>
+  group.brands.map((brand) => ({ ...brand, category: group.title }))
+);
 
 export const DESIGN_PILLARS = [
   {

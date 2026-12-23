@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 66" fill="none">
+  <!-- Geometric Century architectural prism/star mark -->
+  <polygon points="24,8 30,22 44,22 33,31 37,45 24,36 11,45 15,31 4,22 18,22" fill="#E31E24"/>
+  <polygon points="24,14 27,22 35,22 29,27 31,35 24,30 17,35 19,27 13,22 21,22" fill="#FFFFFF"/>
+  <!-- Brand Wordmark -->
+  <text x="56" y="31" fill="#E31E24" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="900" letter-spacing="1.8">CENTURY</text>
+  <text x="56" y="49" fill="#231F20" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="4.2">LAMINATES</text>
+</svg>

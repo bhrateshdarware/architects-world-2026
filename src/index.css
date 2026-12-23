@@ -104,27 +104,6 @@
   animation: ep-card-fade 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
-/* Continuous Left-to-Right Brand Logo Strip */
-@keyframes aw-brands-ltr {
-  0% {
-    transform: translate3d(-50%, 0, 0);
-  }
-  100% {
-    transform: translate3d(0, 0, 0);
-  }
-}
-
-.aw-brands-track-ltr {
-  display: flex;
-  width: max-content;
-  animation: aw-brands-ltr 48s linear infinite;
-  will-change: transform;
-}
-
-.aw-brands-track-ltr:hover {
-  animation-play-state: paused;
-}
-
 /* Flanking gradient line-art using Original Espresso (#6B5140) */
 .vp-line-left {
   width: 86px;
