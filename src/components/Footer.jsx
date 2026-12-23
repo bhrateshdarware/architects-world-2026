@@ -25,6 +25,51 @@ export default function Footer({ onNavigate, onNavigateToSection }) {
               {BUSINESS_INFO.tagline}
             </p>
             <p className="text-xs text-[#F5EEDB]/65">GSTIN: {BUSINESS_INFO.gstin}</p>
+
+            {/* Social & Direct Messaging Icons */}
+            <div className="pt-1 flex items-center gap-3">
+              <a
+                href={BUSINESS_INFO.instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow Architects World on Instagram"
+                title="Instagram — @architectsworld.india"
+                className="w-10 h-10 rounded-[11px] bg-[#F1EAE0]/[0.09] border border-[#F5EEDB]/25 text-[#F5EEDB] hover:bg-[#F5EEDB] hover:text-[#3B2A1F] hover:border-[#F5EEDB] hover:-translate-y-0.5 flex items-center justify-center transition-all duration-200 shadow-[0_6px_16px_rgba(0,0,0,0.14)]"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.9"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="w-[19px] h-[19px]"
+                  aria-hidden="true"
+                >
+                  <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" />
+                  <circle cx="12" cy="12" r="4.2" />
+                  <circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none" />
+                </svg>
+              </a>
+
+              <a
+                href={BUSINESS_INFO.whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Chat with Architects World on WhatsApp (+91 96850 73331)"
+                title="WhatsApp — +91 96850 73331"
+                className="w-10 h-10 rounded-[11px] bg-[#F1EAE0]/[0.09] border border-[#F5EEDB]/25 text-[#F5EEDB] hover:bg-[#F5EEDB] hover:text-[#3B2A1F] hover:border-[#F5EEDB] hover:-translate-y-0.5 flex items-center justify-center transition-all duration-200 shadow-[0_6px_16px_rgba(0,0,0,0.14)]"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  className="w-[19px] h-[19px]"
+                  aria-hidden="true"
+                >
+                  <path d="M12.04 2C6.54 2 2.06 6.48 2.06 11.98c0 1.76.46 3.48 1.34 5L2 22l5.15-1.35a9.93 9.93 0 0 0 4.89 1.28h.01c5.5 0 9.97-4.48 9.97-9.98C22.02 6.48 17.54 2 12.04 2zm5.8 14.13c-.24.68-1.42 1.3-1.97 1.38-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.02-1.3-4.99-4.35-5.14-4.55-.15-.2-1.23-1.64-1.23-3.12 0-1.49.78-2.22 1.06-2.52.27-.3.6-.38.8-.38h.58c.19 0 .44-.07.68.52.24.59.84 2.05.91 2.2.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.32-.13.62.18.3.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.45 1.51.3.15.48.13.66-.07.18-.2.76-.88.96-1.19.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.07.13.07.75-.17 1.43z" />
+                </svg>
+              </a>
+            </div>
           </div>
 
           {/* Company Links */}

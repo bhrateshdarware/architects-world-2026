@@ -38,6 +38,8 @@ export const BUSINESS_INFO = Object.freeze({
   coordinates: Object.freeze({ lat: 22.7040067, lng: 75.8702642 }),
   phone: '+91 9685073331',
   whatsappNumber: '919685073331',
+  whatsappHref: 'https://wa.me/919685073331',
+  instagramUrl: 'https://www.instagram.com/architectsworld.india/',
   phoneHref: 'tel:+919685073331',
   email: 'contact@architectsworld.in',
   emailHref: 'mailto:contact@architectsworld.in',
