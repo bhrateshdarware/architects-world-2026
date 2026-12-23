@@ -4,6 +4,7 @@ import Hero3DHeader from './components/Hero3DHeader';
 import MaterialsShowcase from './components/MaterialsShowcase';
 import BrandsMarquee from './components/BrandsMarquee';
 import Footer from './components/Footer';
+import FloatingWhatsApp from './components/FloatingWhatsApp';
 import AboutPage from './pages/AboutPage';
 import CataloguePage from './pages/CataloguePage';
 import ContactPage from './pages/ContactPage';
@@ -97,6 +98,7 @@ export default function App() {
       </main>
 
       <Footer onNavigate={navigate} onNavigateToSection={navigateToSection} />
+      <FloatingWhatsApp />
     </div>
   );
 }
